@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ibraheem Syed 👋
 
-<!--
-**ibraheemsyedddd/ibraheemsyedddd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌍 GIS & Remote Sensing Student | Mapping Azad Jammu & Kashmir and beyond
 
-Here are some ideas to get you started:
+I'm doing a BS in GIS & Remote Sensing at the University of Azad Jammu and Kashmir (2024–2028). I turn satellite data and elevation models into maps that answer real questions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white)
+![ArcMap](https://img.shields.io/badge/ArcMap-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)
+
+## 🗺️ Featured Projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| 🏙️ Islamabad LULC Change | Studies land use and land cover change | GEE, ArcMap |
+| 💧 AJK Watersheds | Maps the main river basins of AJK | ArcMap, Python |
+| 🌊 Bagh Flood Analysis | Analyses flooding in Bagh | GIS |
+| 🌡️ Lahore Temperature Change | Detects temperature change | Python, ArcMap |
+| ⛰️ AJK Slope Analysis | Maps terrain steepness | GIS |
+| 🎨 Creative Coding | Animation built in Python | Pygame |
+
