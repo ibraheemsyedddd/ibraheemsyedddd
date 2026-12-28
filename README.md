@@ -2,7 +2,7 @@
 
 ### GIS & Remote Sensing Student | Geospatial analysis and mapping
 
-I'm pursuing a BS in GIS & Remote Sensing at the University of Azad Jammu and Kashmir (2024–2028). I work with geospatial data, elevation models and satellite imagery to create maps and explore spatial questions.
+I'm pursuing a BS in GIS & Remote Sensing at the University of Azad Jammu and Kashmir (2024–2028). I work with geospatial data, satellite imagery and elevation models to investigate spatial questions and create maps.
 
 ## Tools
 
@@ -10,19 +10,22 @@ I'm pursuing a BS in GIS & Remote Sensing at the University of Azad Jammu and Ka
 - **Cloud geospatial analysis:** Google Earth Engine
 - **Programming:** Python for GIS
 
-## Featured project
+## Completed Projects
 
-### [AJK Watershed and River Network Delineation](https://github.com/ibraheemsyedddd/ajk-watershed-delineation)
+These are projects I have completed as part of my GIS, remote sensing and programming work.
 
-A geospatial workflow to delineate watersheds and extract river networks within the Azad Jammu and Kashmir boundary using elevation data.
+| Project | Focus | Tools |
+|---|---|---|
+| [AJK Watershed and River Network Delineation](https://github.com/ibraheemsyedddd/ajk-watershed-delineation) | Watershed delineation and river network extraction across AJK | Python, Google Earth Engine, ArcMap |
+| Islamabad LULC Change | Land use and land cover change analysis | Google Earth Engine, ArcMap |
+| Bagh Flood Analysis | GIS-based flood analysis | GIS |
+| Lahore Temperature Change | Temperature change analysis | Python, ArcMap |
+| AJK Slope Analysis | Terrain slope mapping and analysis | GIS |
+| Creative Coding | Python-based animation | Python, Pygame |
 
-- Python workflow using WhiteboxTools, Rasterio and GeoPandas
-- Google Earth Engine script for DEM, slope and hillshade preparation
-- Includes map outputs, scripts, setup instructions and known limitations
+## Current Focus
 
-## What I'm developing
-
-I'm building a practical portfolio in GIS, remote sensing, terrain analysis and Python-based geospatial workflows. More project case studies will be added as they are documented and published.
+Developing a stronger geospatial portfolio through practical GIS, remote sensing, terrain analysis and Python workflows. I am continuing to document project methods, maps and results so each project can be reviewed clearly.
 
 ## Connect
 
