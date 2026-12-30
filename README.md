@@ -19,7 +19,7 @@ These are projects I have completed as part of my GIS, remote sensing and progra
 | [AJK Watershed and River Network Delineation](https://github.com/ibraheemsyedddd/ajk-watershed-delineation) | Watershed delineation and river network extraction across AJK | Python, Google Earth Engine, ArcMap |
 | [Islamabad Land Cover Change](https://github.com/ibraheemsyedddd/islamabad-lulc-change-detection) | Random Forest classification for 2016 and 2025 | Google Earth Engine, ArcMap |
 | [Bagh Flood Susceptibility Analysis](https://github.com/ibraheemsyedddd/bagh-flood-analysis) | Flood susceptibility mapping in five risk zones | ArcMap, Google Earth Engine |
-| Lahore Temperature Change *(page coming soon)* | Temperature change analysis | Python, ArcMap |
+| [Lahore Land Surface Temperature Change](https://github.com/ibraheemsyedddd/lahore-temperature-change-analysis) | Surface temperature change between 2016 and 2026 | Google Earth Engine, Python, ArcMap |
 | AJK Slope Analysis *(page coming soon)* | Terrain slope mapping and analysis | GIS |
 | Creative Coding | Python-based animation | Python, Pygame |
 
